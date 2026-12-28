@@ -1,74 +1,28 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-light.svg" />
-  <img alt="Ziyang Li (@WIIASD) — Self-Hosted Apps and Full-Stack Engineering" src="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-light.svg?v=2" />
+  <img alt="Ziyang Li (@WIIASD) — Software Engineer" src="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=2" width="100%" />
 </picture>
 
 <br />
 
-Building self-hosted full-stack web apps and homelab tooling — focused on **tactile UI craft**, **single-container Docker deployments**, and **privacy-first local data** with zero hardcoded secrets or cloud lock-in.
+## About Me
+
+Hi, I'm **Ziyang Li** (`@WIIASD`) — a software engineer who enjoys building practical, well-crafted tools for everyday use.
+
+- Mostly working across **TypeScript / React** on the frontend and **Python / FastAPI** on the backend
+- Into **self-hosting, homelab infrastructure, and single-container Docker setups** that stay fast, private, and easy to run locally
+- Always experimenting with new side projects, interactive UI details, and small utilities that scratch my own itch
 
 ---
 
-## Featured Projects
+## Projects
 
-### [Vinyl Archive & Management](https://github.com/WIIASD/vinyl-management)
-
-A self-hosted Discogs vinyl collection dashboard and zero-API static showcase designed around a **Warm Analog Listening Room** aesthetic.
-
-- **Interactive Vinyl Craft** — proportional walnut record shelves, live gravity-reactive liquid-filled 3D disc flipping, multi-LP gatefold inspection, and a draggable Apple Music mini-player.
-- **Collector DNA** — 360° interactive color spectrum wheel, 2D physics pressing crate, financial bookkeeping, and Telegram wantlist deal alerts.
-- **Self-Hosted & Safe by Default** — single multi-stage Docker container (GHCR) with SQLite persistence, CSRF protection, and an isolated read-only Nginx static showcase mode for public sharing.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/WIIASD/vinyl-management">
-        <img src="https://raw.githubusercontent.com/WIIASD/vinyl-management/main/docs/screenshots/shelf.webp" alt="Walnut Record Shelf with Proportional Sleeves and Artist Captions" />
-      </a>
-      <sub><strong>Walnut Record Shelf</strong> — proportional sleeves, spine metadata, and quick filtering</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/WIIASD/vinyl-management">
-        <img src="https://raw.githubusercontent.com/WIIASD/vinyl-management/main/docs/screenshots/liquid-vinyl.webp" alt="Live gravity-reactive liquid-filled vinyl sloshing and flipping in 3D" />
-      </a>
-      <sub><strong>Live Liquid-Filled Disc &amp; 3D Flip</strong> — interactive physics and side-to-side inspection</sub>
-    </td>
-  </tr>
-</table>
-
-`FastAPI` · `React` · `TypeScript` · `Tailwind CSS` · `SQLite` · `Recharts` · `Docker`
-
-<br />
-
-### [Homelab Dashboard](https://github.com/WIIASD/homelab-dashboard)
-
-A fast, single-container home server control plane built for LAN/VPN operation with **FastAPI**, **React + TypeScript**, and **SQLite**.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Proxies &amp; Containers</strong><br />
-      Full Nginx Proxy Manager CRUD with wildcard SSL auto-selection, expiry warnings, keyboard command search (<code>⌘K</code>), plus Portainer controls and an ANSI-clean live Docker log viewer.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Proxmox &amp; TrueNAS Telemetry</strong><br />
-      Live host/VM/LXC monitoring with stacked real vs. cached memory (<code>/proc/meminfo</code> &amp; ZFS ARC), SMART disk health, storage pools, and active TrueNAS alerts.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Dev Inbox &amp; Security Posture</strong><br />
-      Unified multi-repo GitHub PR inbox, read-only Issues tracker, aggregated security posture checks across NPM/TrueNAS/Portainer, and OpenRouter LLM credit &amp; spend analytics.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Hardened Single Container</strong><br />
-      Multi-stage Docker build running <code>pytest</code> and <code>Vitest</code> at build time, optional session/Bearer/trusted-header auth, read-only mode, and always-on CSRF protection.
-    </td>
-  </tr>
-</table>
-
-`FastAPI` · `React` · `TypeScript` · `Tailwind CSS` · `SQLite` · `Docker` · `Proxmox` · `TrueNAS`
+| Project | Status | Overview | Stack |
+| :--- | :--- | :--- | :--- |
+| [**vinyl-management**](https://github.com/WIIASD/vinyl-management) | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) | Self-hosted Discogs vinyl collection dashboard and zero-API static showcase with interactive disc inspection, Collector DNA views, and audio previews. | `FastAPI` · `React` · `TypeScript` · `SQLite` · `Docker` |
+| [**homelab-dashboard**](https://github.com/WIIASD/homelab-dashboard) | ![Maintained](https://img.shields.io/badge/Maintained-2563EB?style=flat-square) | Single-container home server dashboard integrating Nginx Proxy Manager, Proxmox, TrueNAS, Portainer logs/controls, GitHub PRs/Issues, and OpenRouter spend tracking. | `FastAPI` · `React` · `TypeScript` · `SQLite` · `Docker` |
+| [**Procedural-2D-Tilemap-Dungeon-Generator**](https://github.com/WIIASD/Procedural-2D-Tilemap-Dungeon-Generator) | ![Archive](https://img.shields.io/badge/Archive-475569?style=flat-square) | Unity 2D procedural tilemap dungeon generator with modular room generators, tile palettes, and camera controls. | `Unity` · `C#` · `ShaderLab` |
 
 ---
 

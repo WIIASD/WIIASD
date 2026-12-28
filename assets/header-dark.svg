@@ -1,27 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Ziyang Li (@WIIASD) — Self-Hosted Apps and Full-Stack Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Ziyang Li (@WIIASD) — Software Engineer">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E1117" />
-      <stop offset="55%" stop-color="#131822" />
-      <stop offset="100%" stop-color="#18151A" />
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="60%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#131B2E" />
     </linearGradient>
-    <radialGradient id="amber-glow" cx="82%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#D98A4E" stop-opacity="0.20" />
-      <stop offset="55%" stop-color="#D98A4E" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#D98A4E" stop-opacity="0" />
+    <radialGradient id="accent-glow" cx="82%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="slate-glow" cx="18%" cy="15%" r="45%">
-      <stop offset="0%" stop-color="#6E9AF8" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#6E9AF8" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="vinyl-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8A972" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#8B949E" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#E8A972" stop-opacity="0.35" />
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
-    <linearGradient id="label-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E39D5F" />
-      <stop offset="100%" stop-color="#B56534" />
+    <linearGradient id="card-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.35" />
     </linearGradient>
     <clipPath id="card-clip">
       <rect x="0" y="0" width="900" height="220" rx="16" ry="16" />
@@ -31,54 +26,56 @@
   <g clip-path="url(#card-clip)">
     <!-- Base Surface -->
     <rect width="900" height="220" fill="url(#bg-dark)" />
-    <rect width="900" height="220" fill="url(#slate-glow)" />
-    <rect width="900" height="220" fill="url(#amber-glow)" />
+    <rect width="900" height="220" fill="url(#accent-glow)" />
 
-    <!-- Subtle Engineering Dot Grid -->
-    <g fill="#8B949E" opacity="0.14">
-      <circle cx="596" cy="36" r="1.2" /><circle cx="620" cy="36" r="1.2" /><circle cx="644" cy="36" r="1.2" /><circle cx="668" cy="36" r="1.2" />
-      <circle cx="596" cy="60" r="1.2" /><circle cx="620" cy="60" r="1.2" /><circle cx="644" cy="60" r="1.2" /><circle cx="668" cy="60" r="1.2" />
-      <circle cx="596" cy="84" r="1.2" /><circle cx="620" cy="84" r="1.2" /><circle cx="644" cy="84" r="1.2" /><circle cx="668" cy="84" r="1.2" />
-      <circle cx="596" cy="108" r="1.2" /><circle cx="620" cy="108" r="1.2" /><circle cx="644" cy="108" r="1.2" /><circle cx="668" cy="108" r="1.2" />
-      <circle cx="596" cy="132" r="1.2" /><circle cx="620" cy="132" r="1.2" /><circle cx="644" cy="132" r="1.2" /><circle cx="668" cy="132" r="1.2" />
-      <circle cx="596" cy="156" r="1.2" /><circle cx="620" cy="156" r="1.2" /><circle cx="644" cy="156" r="1.2" /><circle cx="668" cy="156" r="1.2" />
-      <circle cx="596" cy="180" r="1.2" /><circle cx="620" cy="180" r="1.2" /><circle cx="644" cy="180" r="1.2" /><circle cx="668" cy="180" r="1.2" />
+    <!-- Subtle Dot Grid -->
+    <g fill="#94A3B8" opacity="0.15">
+      <circle cx="592" cy="36" r="1.2" /><circle cx="616" cy="36" r="1.2" /><circle cx="640" cy="36" r="1.2" /><circle cx="664" cy="36" r="1.2" />
+      <circle cx="592" cy="60" r="1.2" /><circle cx="616" cy="60" r="1.2" /><circle cx="640" cy="60" r="1.2" /><circle cx="664" cy="60" r="1.2" />
+      <circle cx="592" cy="84" r="1.2" /><circle cx="616" cy="84" r="1.2" /><circle cx="640" cy="84" r="1.2" /><circle cx="664" cy="84" r="1.2" />
+      <circle cx="592" cy="108" r="1.2" /><circle cx="616" cy="108" r="1.2" /><circle cx="640" cy="108" r="1.2" /><circle cx="664" cy="108" r="1.2" />
+      <circle cx="592" cy="132" r="1.2" /><circle cx="616" cy="132" r="1.2" /><circle cx="640" cy="132" r="1.2" /><circle cx="664" cy="132" r="1.2" />
+      <circle cx="592" cy="156" r="1.2" /><circle cx="616" cy="156" r="1.2" /><circle cx="640" cy="156" r="1.2" /><circle cx="664" cy="156" r="1.2" />
+      <circle cx="592" cy="180" r="1.2" /><circle cx="616" cy="180" r="1.2" /><circle cx="640" cy="180" r="1.2" /><circle cx="664" cy="180" r="1.2" />
     </g>
 
-    <!-- Right-Side Minimal Vinyl + Server Craft Motif -->
-    <g transform="translate(792, 110)">
-      <circle r="118" fill="#11151E" stroke="url(#vinyl-sheen)" stroke-width="1.2" />
-      <circle r="102" fill="none" stroke="#8B949E" stroke-opacity="0.16" stroke-width="1" />
-      <circle r="88" fill="none" stroke="#8B949E" stroke-opacity="0.14" stroke-width="1" />
-      <circle r="74" fill="none" stroke="#8B949E" stroke-opacity="0.16" stroke-width="1" />
-      <circle r="60" fill="none" stroke="#E39D5F" stroke-opacity="0.22" stroke-width="1" />
-      <circle r="48" fill="none" stroke="#8B949E" stroke-opacity="0.15" stroke-width="1" />
-      <!-- Subtle groove highlight arcs -->
-      <path d="M -72 -52 A 88 88 0 0 1 -16 -86" fill="none" stroke="#F0C08F" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round" />
-      <path d="M 52 72 A 88 88 0 0 1 16 86" fill="none" stroke="#F0C08F" stroke-opacity="0.25" stroke-width="1.4" stroke-linecap="round" />
-      <!-- Warm center label -->
-      <circle r="30" fill="url(#label-grad)" />
-      <circle r="24" fill="none" stroke="#131822" stroke-opacity="0.28" stroke-width="1" />
-      <circle r="5.5" fill="#0E1117" />
-    </g>
+    <!-- Right-Side Minimalist Terminal / Systems Stack Motif -->
+    <g transform="translate(626, 40)">
+      <!-- Back layer card -->
+      <rect x="28" y="18" width="214" height="122" rx="12" fill="#141C2D" stroke="#26334D" stroke-width="1" opacity="0.65" />
+      <!-- Front terminal window -->
+      <rect x="0" y="0" width="222" height="126" rx="12" fill="#0F172A" stroke="url(#card-stroke)" stroke-width="1.2" />
+      <!-- Window chrome -->
+      <line x1="0" y1="26" x2="222" y2="26" stroke="#1E293B" stroke-width="1" />
+      <circle cx="16" cy="13" r="3" fill="#475569" />
+      <circle cx="28" cy="13" r="3" fill="#475569" />
+      <circle cx="40" cy="13" r="3" fill="#475569" />
+      <text x="206" y="16.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748B">~/wiiasd</text>
 
-    <!-- Minimal Server Status Bars Accent (subtle nod to homelab) -->
-    <g transform="translate(622, 46)" opacity="0.85">
-      <rect x="0" y="0" width="46" height="10" rx="5" fill="#1C2331" stroke="#2D3648" stroke-width="1" />
-      <circle cx="8" cy="5" r="2.2" fill="#4ADE80" />
-      <rect x="16" y="3.5" width="22" height="3" rx="1.5" fill="#475569" />
+      <!-- Minimal abstract code / status lines -->
+      <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#60A5FA">&gt;_</text>
+      <rect x="38" y="42" width="74" height="6" rx="3" fill="#334155" />
+      <rect x="118" y="42" width="40" height="6" rx="3" fill="#60A5FA" opacity="0.55" />
 
-      <rect x="0" y="16" width="46" height="10" rx="5" fill="#1C2331" stroke="#2D3648" stroke-width="1" />
-      <circle cx="8" cy="21" r="2.2" fill="#E39D5F" />
-      <rect x="16" y="19.5" width="16" height="3" rx="1.5" fill="#475569" />
+      <circle cx="20" cy="70" r="3" fill="#34D399" />
+      <rect x="32" y="67" width="92" height="6" rx="3" fill="#1E293B" />
+      <rect x="132" y="67" width="54" height="6" rx="3" fill="#334155" />
+
+      <circle cx="20" cy="90" r="3" fill="#818CF8" />
+      <rect x="32" y="87" width="66" height="6" rx="3" fill="#1E293B" />
+      <rect x="106" y="87" width="84" height="6" rx="3" fill="#334155" />
+
+      <circle cx="20" cy="110" r="3" fill="#60A5FA" />
+      <rect x="32" y="107" width="110" height="6" rx="3" fill="#1E293B" />
+      <rect x="150" y="107" width="28" height="6" rx="3" fill="#34D399" opacity="0.45" />
     </g>
 
     <!-- Left Accent Rule -->
-    <rect x="44" y="42" width="3.5" height="136" rx="2" fill="url(#label-grad)" />
+    <rect x="44" y="42" width="3.5" height="136" rx="2" fill="url(#bar-grad)" />
 
     <!-- Eyebrow Handle -->
-    <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#E39D5F">
-      @WIIASD · SELF-HOSTED &amp; FULL-STACK
+    <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#60A5FA">
+      @WIIASD · SOFTWARE ENGINEER
     </text>
 
     <!-- Main Name -->
@@ -87,29 +84,29 @@
     </text>
 
     <!-- Tagline -->
-    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9DA7B3">
-      Self-hosted web apps &amp; homelab tooling, built for local speed.
+    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#94A3B8">
+      Full-stack engineering, self-hosted apps &amp; homelab tooling.
     </text>
 
     <!-- Subtle Tech Pills -->
     <g transform="translate(64, 158)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
-      <rect x="0" y="0" width="76" height="24" rx="6" fill="#1A2130" stroke="#2E384B" stroke-width="1" />
-      <text x="38" y="16" text-anchor="middle" fill="#C9D1D9">FastAPI</text>
+      <rect x="0" y="0" width="96" height="24" rx="6" fill="#162033" stroke="#293852" stroke-width="1" />
+      <text x="48" y="16" text-anchor="middle" fill="#CBD5E1">TypeScript</text>
 
-      <rect x="86" y="0" width="96" height="24" rx="6" fill="#1A2130" stroke="#2E384B" stroke-width="1" />
-      <text x="134" y="16" text-anchor="middle" fill="#C9D1D9">TypeScript</text>
+      <rect x="106" y="0" width="68" height="24" rx="6" fill="#162033" stroke="#293852" stroke-width="1" />
+      <text x="140" y="16" text-anchor="middle" fill="#CBD5E1">Python</text>
 
-      <rect x="192" y="0" width="64" height="24" rx="6" fill="#1A2130" stroke="#2E384B" stroke-width="1" />
-      <text x="224" y="16" text-anchor="middle" fill="#C9D1D9">React</text>
+      <rect x="184" y="0" width="64" height="24" rx="6" fill="#162033" stroke="#293852" stroke-width="1" />
+      <text x="216" y="16" text-anchor="middle" fill="#CBD5E1">React</text>
 
-      <rect x="266" y="0" width="68" height="24" rx="6" fill="#1A2130" stroke="#2E384B" stroke-width="1" />
-      <text x="300" y="16" text-anchor="middle" fill="#C9D1D9">Docker</text>
+      <rect x="258" y="0" width="76" height="24" rx="6" fill="#162033" stroke="#293852" stroke-width="1" />
+      <text x="296" y="16" text-anchor="middle" fill="#CBD5E1">FastAPI</text>
 
-      <rect x="344" y="0" width="68" height="24" rx="6" fill="#1A2130" stroke="#2E384B" stroke-width="1" />
-      <text x="378" y="16" text-anchor="middle" fill="#C9D1D9">SQLite</text>
+      <rect x="344" y="0" width="68" height="24" rx="6" fill="#162033" stroke="#293852" stroke-width="1" />
+      <text x="378" y="16" text-anchor="middle" fill="#CBD5E1">Docker</text>
     </g>
 
     <!-- Subtle Outer Border -->
-    <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="15.25" ry="15.25" fill="none" stroke="#2B3342" stroke-width="1.5" />
+    <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="15.25" ry="15.25" fill="none" stroke="#263144" stroke-width="1.5" />
   </g>
 </svg>
