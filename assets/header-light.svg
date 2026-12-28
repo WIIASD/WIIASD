@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Ziyang Li (@WIIASD) — Self-Hosted Apps and Full-Stack Engineering">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBFA" />
+      <stop offset="60%" stop-color="#F6F3EE" />
+      <stop offset="100%" stop-color="#F2ECE4" />
+    </linearGradient>
+    <radialGradient id="amber-glow-light" cx="84%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#C87537" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#C87537" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#C87537" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="label-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C97335" />
+      <stop offset="100%" stop-color="#9E4F20" />
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0" y="0" width="900" height="220" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Base Surface -->
+    <rect width="900" height="220" fill="url(#bg-light)" />
+    <rect width="900" height="220" fill="url(#amber-glow-light)" />
+
+    <!-- Subtle Engineering Dot Grid -->
+    <g fill="#8C857B" opacity="0.22">
+      <circle cx="596" cy="36" r="1.2" /><circle cx="620" cy="36" r="1.2" /><circle cx="644" cy="36" r="1.2" /><circle cx="668" cy="36" r="1.2" />
+      <circle cx="596" cy="60" r="1.2" /><circle cx="620" cy="60" r="1.2" /><circle cx="644" cy="60" r="1.2" /><circle cx="668" cy="60" r="1.2" />
+      <circle cx="596" cy="84" r="1.2" /><circle cx="620" cy="84" r="1.2" /><circle cx="644" cy="84" r="1.2" /><circle cx="668" cy="84" r="1.2" />
+      <circle cx="596" cy="108" r="1.2" /><circle cx="620" cy="108" r="1.2" /><circle cx="644" cy="108" r="1.2" /><circle cx="668" cy="108" r="1.2" />
+      <circle cx="596" cy="132" r="1.2" /><circle cx="620" cy="132" r="1.2" /><circle cx="644" cy="132" r="1.2" /><circle cx="668" cy="132" r="1.2" />
+      <circle cx="596" cy="156" r="1.2" /><circle cx="620" cy="156" r="1.2" /><circle cx="644" cy="156" r="1.2" /><circle cx="668" cy="156" r="1.2" />
+      <circle cx="596" cy="180" r="1.2" /><circle cx="620" cy="180" r="1.2" /><circle cx="644" cy="180" r="1.2" /><circle cx="668" cy="180" r="1.2" />
+    </g>
+
+    <!-- Right-Side Minimal Vinyl + Server Craft Motif -->
+    <g transform="translate(792, 110)">
+      <circle r="118" fill="#23252A" stroke="#B8703B" stroke-opacity="0.35" stroke-width="1.2" />
+      <circle r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+      <circle r="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1" />
+      <circle r="74" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
+      <circle r="60" fill="none" stroke="#E39D5F" stroke-opacity="0.24" stroke-width="1" />
+      <circle r="48" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+      <!-- Subtle groove highlight arcs -->
+      <path d="M -72 -52 A 88 88 0 0 1 -16 -86" fill="none" stroke="#F4C79B" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M 52 72 A 88 88 0 0 1 16 86" fill="none" stroke="#F4C79B" stroke-opacity="0.30" stroke-width="1.4" stroke-linecap="round" />
+      <!-- Warm center label -->
+      <circle r="30" fill="url(#label-grad-light)" />
+      <circle r="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1" />
+      <circle r="5.5" fill="#F6F3EE" />
+    </g>
+
+    <!-- Minimal Server Status Bars Accent -->
+    <g transform="translate(622, 46)" opacity="0.9">
+      <rect x="0" y="0" width="46" height="10" rx="5" fill="#FFFFFF" stroke="#DCD5CB" stroke-width="1" />
+      <circle cx="8" cy="5" r="2.2" fill="#16A34A" />
+      <rect x="16" y="3.5" width="22" height="3" rx="1.5" fill="#C4BCB1" />
+
+      <rect x="0" y="16" width="46" height="10" rx="5" fill="#FFFFFF" stroke="#DCD5CB" stroke-width="1" />
+      <circle cx="8" cy="21" r="2.2" fill="#C97335" />
+      <rect x="16" y="19.5" width="16" height="3" rx="1.5" fill="#C4BCB1" />
+    </g>
+
+    <!-- Left Accent Rule -->
+    <rect x="44" y="42" width="3.5" height="136" rx="2" fill="url(#label-grad-light)" />
+
+    <!-- Eyebrow Handle -->
+    <text x="64" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4" fill="#B55E27">
+      @WIIASD · SELF-HOSTED &amp; FULL-STACK
+    </text>
+
+    <!-- Main Name -->
+    <text x="64" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#1B1F24">
+      Ziyang Li
+    </text>
+
+    <!-- Tagline -->
+    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#57606A">
+      Self-hosted web apps &amp; homelab tooling, built for local speed.
+    </text>
+
+    <!-- Subtle Tech Pills -->
+    <g transform="translate(64, 158)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
+      <rect x="0" y="0" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#DDD6CC" stroke-width="1" />
+      <text x="38" y="16" text-anchor="middle" fill="#24292F">FastAPI</text>
+
+      <rect x="86" y="0" width="96" height="24" rx="6" fill="#FFFFFF" stroke="#DDD6CC" stroke-width="1" />
+      <text x="134" y="16" text-anchor="middle" fill="#24292F">TypeScript</text>
+
+      <rect x="192" y="0" width="64" height="24" rx="6" fill="#FFFFFF" stroke="#DDD6CC" stroke-width="1" />
+      <text x="224" y="16" text-anchor="middle" fill="#24292F">React</text>
+
+      <rect x="266" y="0" width="68" height="24" rx="6" fill="#FFFFFF" stroke="#DDD6CC" stroke-width="1" />
+      <text x="300" y="16" text-anchor="middle" fill="#24292F">Docker</text>
+
+      <rect x="344" y="0" width="68" height="24" rx="6" fill="#FFFFFF" stroke="#DDD6CC" stroke-width="1" />
+      <text x="378" y="16" text-anchor="middle" fill="#24292F">SQLite</text>
+    </g>
+
+    <!-- Subtle Outer Border -->
+    <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="15.25" ry="15.25" fill="none" stroke="#E2DCD3" stroke-width="1.5" />
+  </g>
+</svg>
