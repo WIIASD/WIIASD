@@ -8,7 +8,7 @@
 
 ## About Me
 
-Hi, I'm **WIIASD** — a software engineer from AWS who enjoys building practical, well-crafted tools for everyday use.
+Hi, I'm **WIIASD** (Ziyang) — a software engineer from AWS who enjoys building practical, well-crafted tools for everyday use.
 
 - Mostly working across **TypeScript / React** on the frontend and **Python / FastAPI** on the backend
 - Into **self-hosting, homelab infrastructure, and single-container Docker setups** that stay fast, private, and easy to run locally
