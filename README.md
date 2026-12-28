@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-light.svg?v=2" />
-  <img alt="Ziyang Li (@WIIASD) — Software Engineer" src="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-light.svg?v=3" />
+  <img alt="WIIASD — Software Engineer" src="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg?v=3" width="100%" />
 </picture>
 
 <br />
 
 ## About Me
 
-Hi, I'm **Ziyang Li** (`@WIIASD`) — a software engineer from AWS who enjoys building practical, well-crafted tools for everyday use.
+Hi, I'm **WIIASD** — a software engineer from AWS who enjoys building practical, well-crafted tools for everyday use.
 
 - Mostly working across **TypeScript / React** on the frontend and **Python / FastAPI** on the backend
 - Into **self-hosting, homelab infrastructure, and single-container Docker setups** that stay fast, private, and easy to run locally
