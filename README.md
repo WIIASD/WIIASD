@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Ziyang Li (@WIIASD) — Self-Hosted Apps and Full-Stack Engineering" src="./assets/header-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-light.svg" />
+  <img alt="Ziyang Li (@WIIASD) — Self-Hosted Apps and Full-Stack Engineering" src="https://raw.githubusercontent.com/WIIASD/WIIASD/main/assets/header-dark.svg" width="100%" />
 </picture>
 
 <br />
